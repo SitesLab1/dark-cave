@@ -1,0 +1,77 @@
+/* Parede de desenhos e a alternância entre caverna (escuro) e estúdio (claro) */
+.topo{height:125svh}
+
+/* parede */
+.gruta{position:relative;height:max(100svh,640px);overflow:hidden;background:#0b0908 url(../img/parede-1672.webp) center/cover;touch-action:pan-y;isolation:isolate}
+.gruta canvas{position:absolute;inset:0;width:100%;height:100%}
+.gruta::before,.gruta::after{content:"";position:absolute;z-index:1;inset:0 0 auto;height:22%;background:linear-gradient(#000,transparent);pointer-events:none}
+.gruta::after{inset:auto 0 0;height:34%;background:linear-gradient(transparent,rgb(0 0 0/.86))}
+.gruta-texto{position:absolute;z-index:3;left:var(--margem);bottom:clamp(64px,10svh,104px);max-width:30em;pointer-events:none;text-shadow:0 2px 18px #000}
+.gruta-texto p{margin-top:14px;max-width:27em;text-wrap:pretty}
+.achados{position:absolute;z-index:3;right:var(--margem);bottom:clamp(64px,10svh,104px);display:flex;gap:9px;align-items:center;margin:0;font-weight:700;text-shadow:0 2px 14px #000}
+.achados i{width:13px;height:13px;border-radius:50%;box-shadow:inset 0 0 0 2px var(--areia);transition:background-color .4s,box-shadow .4s}
+.achados i.sim{background:var(--luz);box-shadow:0 0 14px var(--luz)}
+.achados span{margin-left:6px}
+.desenhos{list-style:none;margin:0;padding:0}
+.desenhos button{position:absolute;z-index:2;left:var(--x);top:var(--y);width:var(--l);height:var(--h);transform:translate(-50%,-50%);padding:0;border:0;background:none;color:var(--creme);cursor:pointer;border-radius:20px}
+.desenhos img{width:100%;height:100%;object-fit:contain}
+.js .gruta.viva .desenhos img{opacity:0}
+.desenhos span{position:absolute;left:50%;top:100%;transform:translate(-50%,4px);padding:7px 13px;border-radius:9px;background:var(--luz);color:#000;font-weight:700;white-space:nowrap;opacity:0;transition:opacity .2s,transform .35s var(--sai)}
+.desenhos button:is(:hover,:focus-visible) span{opacity:1;transform:translate(-50%,-10px)}
+
+/* o estúdio é claro: a página sai da caverna */
+.estudio,.funciona{background:var(--creme);color:#000}
+.estudio{border-radius:clamp(28px,4vw,60px) clamp(28px,4vw,60px) 0 0;margin-top:calc(clamp(28px,4vw,60px)*-1);z-index:4;padding-bottom:clamp(72px,7vw,120px)}
+.estudio .abre p,.funciona .abre p{color:#2b251d}
+.estudio :focus-visible,.funciona :focus-visible{outline-color:#000}
+.veio{display:none}
+.m-equipe{background:#000;color:var(--creme)}
+.m-equipe dl div{border-top-color:rgb(237 227 208/.24)}
+.js .m-equipe dl div::before{background:rgb(237 227 208/.3)}
+.m-equipe dt{color:var(--luz)}
+.m-conversa{box-shadow:none;color:var(--creme)}
+.equipe{padding-top:clamp(72px,7vw,120px)}
+
+/* pedido sobre a luz da luminária; o passo a passo continua no claro */
+.trabalhos{padding-bottom:clamp(64px,6.4vw,110px)}
+.pedido{background:var(--luz);padding-block:clamp(40px,4.4vw,76px)}
+.funciona{padding-block:clamp(72px,7vw,120px)}
+.funciona .etapa-n{color:var(--brasa)}
+.dizem{padding-block:clamp(72px,7vw,120px) clamp(64px,6vw,100px)}
+
+/* quem passou por aqui: cada fala ao lado da tatuagem dela */
+.falas{grid-template-columns:repeat(12,1fr);gap:clamp(14px,1.4vw,22px)}
+.fala{display:grid;border-radius:22px;overflow:hidden;background:var(--pedra);grid-column:span 6;grid-template-columns:minmax(0,42%) 1fr}
+.fala-maior{grid-column:1/-1;grid-row:auto;grid-template-columns:minmax(0,38%) 1fr;min-height:clamp(320px,46svh,440px)}
+.fala>img{width:100%;height:100%;min-height:0;object-fit:cover;position:static}
+.fala-foto{position:relative;min-height:240px;overflow:hidden}
+.fala-foto img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.fala-texto{display:flex;flex-direction:column;justify-content:center;gap:16px;padding:clamp(20px,2.6vw,44px)}
+.fala blockquote{margin:0}
+.fala-maior p{font-size:clamp(2rem,3.3vw,3.5rem)}
+.aviso-falas{margin-top:22px}
+
+/* galeria: mosaico no computador, tira que corre de lado no celular */
+@media (max-width:767px){
+  .parede,.parede.filtrada{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;margin-inline:calc(var(--margem)*-1);padding-inline:var(--margem);scroll-padding-inline:var(--margem)}
+  .parede .peca,.parede.filtrada .peca:not(.p-yuri-3,.p-caio-3),.parede .p-yuri-3,.parede .p-caio-3{flex:0 0 74vw;aspect-ratio:4/5;scroll-snap-align:start}
+  .peca-nome{opacity:1;transform:none}
+  .trabalhos,.equipe{overflow-x:clip}
+  .js .parede .peca{--d:0!important}
+  .fala,.fala-maior{grid-column:1/-1;grid-template-columns:1fr;min-height:0}
+  .fala-foto{min-height:0;aspect-ratio:5/4}
+  .gruta-texto{bottom:92px;right:var(--margem)}.gruta-texto h2{font-size:2.6rem}
+  .achados{right:auto;left:var(--margem);bottom:52px}
+  .desenhos button{left:var(--xm);top:var(--ym);width:var(--lm);height:var(--hm)}
+  .desenhos span{font-size:.9375rem;padding:5px 10px}
+  .pedido .largura{margin-inline:12px}
+  .rodape nav a{min-width:0}
+}
+@media (prefers-reduced-motion:reduce){.topo{height:100svh}}
+/* a cena do topo escurece só nas bordas e emenda na pedra, sem tela preta no caminho */
+.topo{height:118svh}
+.topo-boca{--r:calc(118% - var(--p,0)*46%)}
+.gruta{margin-top:-12svh;-webkit-mask:linear-gradient(transparent,#000 13svh);mask:linear-gradient(transparent,#000 13svh)}
+.gruta::before{display:none}
+.pedido img[src*="desenho-"]{background:var(--creme);object-fit:contain;padding:3px;border-radius:8px}
+@media (min-width:1100px){.gruta-texto{max-width:none}.gruta-texto h2{max-width:8.6em}}

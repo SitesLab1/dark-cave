@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data: blob:; media-src 'self' blob:; style-src 'self' 'unsafe-inline'; script-src 'self' 'sha256-Du+OJKJSbdUgz5nrHeWWINvez6XKDDU/tyj/5c2uvwo='; object-src 'none'; base-uri 'self'; form-action 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Dark Cave | Estúdio de tatuagem</title>
+<meta name="description" content="Dark Cave, estúdio de tatuagem com quatro artistas: traço fino, preto e sombra, oriental e realismo. Projeto de demonstração.">
+<meta name="theme-color" content="#000000">
+<link rel="icon" href="img/aba.svg" type="image/svg+xml">
+<link rel="alternate icon" href="img/aba-48.png" type="image/png" sizes="48x48">
+<link rel="apple-touch-icon" href="img/aba-180.png">
+<link rel="preload" href="fonts/sofia-sans-extra-condensed.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/secoes.css">
+<meta property="og:title" content="Dark Cave | Estúdio de tatuagem">
+<meta property="og:description" content="Dark Cave, estúdio de tatuagem com quatro artistas: traço fino, preto e sombra, oriental e realismo.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:image" content="https://siteslab1.github.io/dark-cave/img/compartilhar.jpg">
+<link rel="stylesheet" href="css/fim.css">
+<link rel="stylesheet" href="css/caverna.css">
+<link rel="stylesheet" href="css/dentro.css">
+<script>document.documentElement.classList.add('js')</script>
+<script src="js/main.js" defer></script>
+<script src="js/dragao.js" defer></script>
+<script src="js/topo.js" defer></script>
+<script src="js/corredor.js" defer></script>
+<script src="js/fogo.js" defer></script>
+<script src="js/luz.js" defer></script>
+<script src="js/pedido.js" defer></script>
+<script src="js/parede.js" defer></script>
+<link rel="canonical" href="https://siteslab1.github.io/dark-cave/">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta property="og:url" content="https://siteslab1.github.io/dark-cave/">
+<meta property="og:site_name" content="Dark Cave">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "url": "https://siteslab1.github.io/dark-cave/", "name": "Dark Cave", "description": "Projeto de demonstração: site de um estúdio de tatuagem fictício.", "inLanguage": "pt-BR", "creator": {"@type": "Organization", "name": "Sites Lab", "url": "https://siteslab1.github.io/sites-lab/"}}</script>
+</head>
+<body>
+<a class="pular" href="#conteudo">Pular para o conteúdo</a>
+
+<header class="cabecalho" data-cabecalho>
+  <a class="marca" href="#topo" aria-label="Dark Cave, voltar ao topo">
+    <img src="img/simbolo-160.webp" width="160" height="130" alt="">
+    <span aria-hidden="true">Dark <i>Cave</i></span>
+  </a>
+  <nav aria-label="Principal">
+    <a href="#trabalhos">Tatuagens</a>
+    <a href="#tatuadores">Tatuadores</a>
+    <a href="#como-funciona">Como funciona</a>
+    <a href="#estudio">Estúdio</a>
+    <a href="#duvidas">Dúvidas</a>
+  </nav>
+  <a class="botao botao-menor" href="#pedido">Quero tatuar</a>
+</header>
+
+<main id="conteudo">
+  <section class="topo entrada" id="topo" data-topo aria-labelledby="nome">
+    <div class="topo-cena">
+      <div class="topo-video">
+        <picture><source media="(max-width:767px),(max-width:1024px) and (orientation:portrait)" srcset="img/topo-celular.webp"><img class="topo-foto" src="img/topo-2688.webp" srcset="img/topo-1600.webp 1600w, img/topo-2688.webp 2688w" sizes="max(100vw,178vh)" width="2688" height="1512" alt="Yuri tatua um dragão nas costas de um cliente, sob a luz de uma luminária, num estúdio de paredes de pedra" fetchpriority="high"></picture>
+        <img class="topo-pedra" src="img/topo-luz.webp" width="1920" height="1080" alt="">
+        <div class="plano"><h1 id="nome" class="gigante"><span class="nome-dark">Dark</span> <span class="nome-cave">Cave</span></h1></div>
+      </div>
+      <div class="lume" data-lume aria-hidden="true"><img alt=""></div>
+      <div class="convite" data-convite>
+        <p>Estúdio de tatuagem com quatro artistas: traço fino, preto e sombra, oriental e realismo. Você conta a ideia e marca uma conversa com quem vai tatuar.</p>
+        <div class="topo-acoes"><a class="botao" href="#pedido">Contar a minha ideia</a><a class="botao botao-linha" href="#trabalhos">Ver as tatuagens</a></div>
+      </div>
+      <button class="pausa" type="button" data-pausa aria-label="Pausar o movimento">
+        <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path class="i-pausa" d="M7 5h3.5v14H7zM13.5 5H17v14h-3.5z"/><path class="i-toca" d="M8 5l11 7-11 7z"/></svg>
+      </button>
+    </div>
+  </section>
+  <section class="corredor" id="trabalhos" data-corredor aria-labelledby="titulo-trabalhos">
+    <div class="corredor-cena">
+      <h2 id="titulo-trabalhos" data-z>Direto da&nbsp;pele</h2>
+      <ul class="quadros">
+        <li class="quadro" data-z data-de="nara" style="--a:0.800"><button type="button" data-peca="nara-1" data-nome="Ramo de flores" data-lugar="antebraço" data-estilo="Traço fino" data-por="Nara" aria-label="Ampliar: Ramo de flores, antebraço, por Nara"><img src="img/trabalho-nara-1-1122.webp" width="1122" height="1402" loading="lazy" decoding="async" alt=""><span aria-hidden="true"><b>Ramo de flores</b> Nara, traço fino</span></button></li>
+        <li class="quadro" data-z data-de="nara" style="--a:1.000"><button type="button" data-peca="nara-2" data-nome="Andorinha" data-lugar="pulso" data-estilo="Traço fino" data-por="Nara" aria-label="Ampliar: Andorinha, pulso, por Nara"><img src="img/trabalho-nara-2-1254.webp" width="1254" height="1254" loading="lazy" decoding="async" alt=""><span aria-hidden="true"><b>Andorinha</b> Nara, traço fino</span></button></li>
+        <li class="quadro" data-z data-de="nara" style="--a:0.800"><button type="button" data-peca="nara-3" data-nome="Fases da lua" data-lugar="nuca e costas" data-estilo="Traço fino" data-por="Nara" aria-label="Ampliar: Fases da lua, nuca e costas, por Nara"><img src="img/trabalho-nara-3-1122.webp" width="1122" height="1402" loading="lazy" decoding="async" alt=""><span aria-hidden="true"><b>Fases da lua</b> Nara, traço fino</span></button></li>
+        <li class="quadro" data-z data-de="caio" style="--a:0.800"><button type="button" data-peca="caio-1" data-nome="Mandala" data-lugar="ombro" data-estilo="Preto e sombra" data-por="Caio" aria-label="Ampliar: Mandala, ombro, por Caio"><img src="img/trabalho-caio-1-1122.webp" width="1122" height="1402" loading="lazy" decoding="async" alt=""><span aria-hidden="true"><b>Mandala</b> Caio, preto e sombra</span></button></li>
+        <li class="quadro" data-z data-de="caio" style="--a:1.777"><button type="button" data-peca="caio-3" data-nome="Faixas e folhas" data-lugar="antebraço" data-estilo="Preto e sombra" data-por="Caio" aria-label="Ampliar: Faixas e folhas, antebraço, por Caio"><img src="img/trabalho-caio-3-1672.webp" width="1672" height="941" loading="lazy" decoding="async" alt=""><span aria-hidden="true"><b>Faixas e folhas</b> Caio, preto e sombra</span></button></li>
+        <li class="quadro" data-z data-de="caio" style="--a:0.800"><button type="button" data-peca="caio-2" data-nome="Mariposa" data-lugar="panturrilha" data-estilo="Preto e sombra" data-por="Caio" aria-label="Ampliar: Mariposa, panturrilha, por Caio"><img src="img/trabalho-caio-2-1122.webp" width="1122" height="1402" loading="lazy" decoding="async" alt=""><span aria-hidden="true"><b>Mariposa</b> Caio, preto e sombra</span></button></li>
+        <li class="quadro" data-z data-de="yuri" style="--a:0.800"><button type="button" data-peca="yuri-1" data-nome="Carpa e ondas" data-lugar="braço" data-estilo="Oriental" data-por="Yuri" aria-label="Ampliar: Carpa e ondas, braço, por Yuri"><img src="img/trabalho-yuri-1-1122.webp" width="1122" height="1402" loading="lazy" decoding="async" alt=""><span aria-hidden="true"><b>Carpa e ondas</b> Yuri, oriental</span></button></li>
+        <li class="quadro" data-z data-de="yuri" style="--a:1.777"><button type="button" data-peca="yuri-3" data-nome="Garça e sol" data-lugar="costas" data-estilo="Oriental" data-por="Yuri" aria-label="Ampliar: Garça e sol, costas, por Yuri"><img src="img/trabalho-yuri-3-1672.webp" width="1672" height="941" loading="lazy" decoding="async" alt=""><span aria-hidden="true"><b>Garça e sol</b> Yuri, oriental</span></button></li>
+        <li class="quadro" data-z data-de="yuri" style="--a:0.800"><button type="button" data-peca="yuri-2" data-nome="Hannya com peônias" data-lugar="panturrilha" data-estilo="Oriental" data-por="Yuri" aria-label="Ampliar: Hannya com peônias, panturrilha, por Yuri"><img src="img/trabalho-yuri-2-1122.webp" width="1122" height="1402" loading="lazy" decoding="async" alt=""><span aria-hidden="true"><b>Hannya com peônias</b> Yuri, oriental</span></button></li>
+        <li class="quadro" data-z data-de="livia" style="--a:0.800"><button type="button" data-peca="livia-1" data-nome="Olho de onça" data-lugar="antebraço" data-estilo="Realismo" data-por="Lívia" aria-label="Ampliar: Olho de onça, antebraço, por Lívia"><img src="img/trabalho-livia-1-1122.webp" width="1122" height="1402" loading="lazy" decoding="async" alt=""><span aria-hidden="true"><b>Olho de onça</b> Lívia, realismo</span></button></li>
+        <li class="quadro" data-z data-de="livia" style="--a:0.800"><button type="button" data-peca="livia-3" data-nome="Retrato de cachorro" data-lugar="braço" data-estilo="Realismo" data-por="Lívia" aria-label="Ampliar: Retrato de cachorro, braço, por Lívia"><img src="img/trabalho-livia-3-1122.webp" width="1122" height="1402" loading="lazy" decoding="async" alt=""><span aria-hidden="true"><b>Retrato de cachorro</b> Lívia, realismo</span></button></li>
+        <li class="quadro" data-z data-de="livia" style="--a:1.000"><button type="button" data-peca="livia-2" data-nome="Rosa" data-lugar="mão" data-estilo="Realismo" data-por="Lívia" aria-label="Ampliar: Rosa, mão, por Lívia"><img src="img/trabalho-livia-2-1254.webp" width="1254" height="1254" loading="lazy" decoding="async" alt=""><span aria-hidden="true"><b>Rosa</b> Lívia, realismo</span></button></li>
+      </ul>
+      <div class="sua" data-z><p>A próxima pode ser a sua</p><a class="botao" href="#pedido">Quero tatuar</a></div>
+      <nav class="paradas" aria-label="Ir para as tatuagens de cada artista">
+        <button type="button" data-para="nara">Nara</button>
+        <button type="button" data-para="caio">Caio</button>
+        <button type="button" data-para="yuri">Yuri</button>
+        <button type="button" data-para="livia">Lívia</button>
+      </nav>
+    </div>
+    <dialog class="visor" data-visor aria-labelledby="visor-nome">
+      <div class="visor-foto"><img src="data:," alt="" data-visor-img></div>
+      <div class="visor-lado">
+        <h3 id="visor-nome"></h3>
+        <p data-visor-texto></p>
+        <button class="botao" type="button" data-visor-quero>Quero algo assim</button>
+        <div class="visor-passa">
+          <button type="button" data-visor-anda="-1">Anterior</button>
+          <button type="button" data-visor-anda="1">Próxima</button>
+        </div>
+      </div>
+      <button class="visor-fecha" type="button" data-visor-fecha aria-label="Fechar"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg></button>
+    </dialog>
+  </section>
+  <section class="gente" id="tatuadores" aria-labelledby="titulo-equipe">
+    <h2 id="titulo-equipe" class="so-leitor">Quem vai tatuar você</h2>
+    <article class="ato ato-nara" data-ato>
+      <div class="ato-cena">
+        <img class="ato-gente" src="img/recorte-nara-1500.webp" srcset="img/recorte-nara-800.webp 495w, img/recorte-nara-1500.webp 928w" sizes="(max-width:767px) 90vw, 50vw" width="928" height="1500" loading="lazy" alt="Nara de braços cruzados, com tatuagens nos dois braços">
+        <div class="ato-texto"><h3 class="ato-nome">Nara</h3><p class="ato-estilo">Traço fino</p><p>Flores, bichos pequenos e frases curtas, com linha leve e bastante pele em volta. É com ela que muita gente faz a primeira tatuagem.</p><p class="ato-bom"><b>Procure a Nara para</b> Primeira tatuagem, desenho pequeno e lugar delicado, como pulso e nuca.</p><a class="botao" href="#pedido" data-com="nara">Tatuar com a Nara</a></div>
+        <div class="ato-fotos"><figure class=on><img src="img/trabalho-nara-1-1122.webp" width="1122" height="1402" loading="lazy" decoding="async" alt="Tatuagem: ramo de flores, antebraço"><figcaption>Ramo de flores, antebraço</figcaption></figure><figure><img src="img/trabalho-nara-2-1254.webp" width="1254" height="1254" loading="lazy" decoding="async" alt="Tatuagem: andorinha, pulso"><figcaption>Andorinha, pulso</figcaption></figure><figure><img src="img/trabalho-nara-3-1122.webp" width="1122" height="1402" loading="lazy" decoding="async" alt="Tatuagem: fases da lua, nuca e costas"><figcaption>Fases da lua, nuca e costas</figcaption></figure></div>
+      </div>
+    </article>
+    <article class="ato ato-caio" data-ato>
+      <div class="ato-cena">
+        <img class="ato-gente" src="img/recorte-caio-1500.webp" srcset="img/recorte-caio-800.webp 570w, img/recorte-caio-1500.webp 1068w" sizes="(max-width:767px) 90vw, 50vw" width="1068" height="1500" loading="lazy" alt="Caio de braços cruzados, com tatuagens nos dois braços">
+        <div class="ato-texto"><h3 class="ato-nome">Caio</h3><p class="ato-estilo">Preto e sombra</p><p>Mandala, pontilhismo e faixas de preto fechado. Ele risca o desenho direto no corpo para acompanhar o músculo.</p><p class="ato-bom"><b>Procure o Caio para</b> Ombro, braço e perna, e quem quer cobrir uma tatuagem antiga.</p><a class="botao" href="#pedido" data-com="caio">Tatuar com o Caio</a></div>
+        <div class="ato-fotos"><figure class=on><img src="img/trabalho-caio-1-1122.webp" width="1122" height="1402" loading="lazy" decoding="async" alt="Tatuagem: mandala, ombro"><figcaption>Mandala, ombro</figcaption></figure><figure><img src="img/trabalho-caio-2-1122.webp" width="1122" height="1402" loading="lazy" decoding="async" alt="Tatuagem: mariposa, panturrilha"><figcaption>Mariposa, panturrilha</figcaption></figure><figure><img src="img/trabalho-caio-3-1672.webp" width="1672" height="941" loading="lazy" decoding="async" alt="Tatuagem: faixas e folhas, antebraço"><figcaption>Faixas e folhas, antebraço</figcaption></figure></div>
+      </div>
+    </article>
+    <article class="ato ato-yuri" data-ato>
+      <div class="ato-cena">
+        <img class="ato-gente" src="img/recorte-yuri-1500.webp" srcset="img/recorte-yuri-800.webp 532w, img/recorte-yuri-1500.webp 998w" sizes="(max-width:767px) 90vw, 50vw" width="998" height="1500" loading="lazy" alt="Yuri de braços cruzados, com tatuagens nos dois braços">
+        <div class="ato-texto"><h3 class="ato-nome">Yuri</h3><p class="ato-estilo">Oriental</p><p>Carpa, máscara, garça e onda, em cor ou só no preto. Gosta de peça grande, feita em várias sessões.</p><p class="ato-bom"><b>Procure o Yuri para</b> Braço fechado, costas inteiras e projeto para ir fazendo aos poucos.</p><a class="botao" href="#pedido" data-com="yuri">Tatuar com o Yuri</a></div>
+        <div class="ato-fotos"><figure class=on><img src="img/trabalho-yuri-1-1122.webp" width="1122" height="1402" loading="lazy" decoding="async" alt="Tatuagem: carpa e ondas, braço"><figcaption>Carpa e ondas, braço</figcaption></figure><figure><img src="img/trabalho-yuri-2-1122.webp" width="1122" height="1402" loading="lazy" decoding="async" alt="Tatuagem: hannya com peônias, panturrilha"><figcaption>Hannya com peônias, panturrilha</figcaption></figure><figure><img src="img/trabalho-yuri-3-1672.webp" width="1672" height="941" loading="lazy" decoding="async" alt="Tatuagem: garça e sol, costas"><figcaption>Garça e sol, costas</figcaption></figure></div>
+      </div>
+    </article>
+    <article class="ato ato-livia" data-ato>
+      <div class="ato-cena">
+        <img class="ato-gente" src="img/recorte-livia-1500.webp" srcset="img/recorte-livia-800.webp 523w, img/recorte-livia-1500.webp 980w" sizes="(max-width:767px) 90vw, 50vw" width="980" height="1500" loading="lazy" alt="Lívia de braços cruzados, com tatuagens nos dois braços">
+        <div class="ato-texto"><h3 class="ato-nome">Lívia</h3><p class="ato-estilo">Realismo</p><p>Retrato de gente, de bicho e de flor. Traga a foto mais nítida que você tiver, porque é dela que sai o desenho.</p><p class="ato-bom"><b>Procure a Lívia para</b> Homenagem para alguém, retrato do seu bicho e desenho com muito detalhe.</p><a class="botao" href="#pedido" data-com="livia">Tatuar com a Lívia</a></div>
+        <div class="ato-fotos"><figure class=on><img src="img/trabalho-livia-1-1122.webp" width="1122" height="1402" loading="lazy" decoding="async" alt="Tatuagem: olho de onça, antebraço"><figcaption>Olho de onça, antebraço</figcaption></figure><figure><img src="img/trabalho-livia-2-1254.webp" width="1254" height="1254" loading="lazy" decoding="async" alt="Tatuagem: rosa, mão"><figcaption>Rosa, mão</figcaption></figure><figure><img src="img/trabalho-livia-3-1122.webp" width="1122" height="1402" loading="lazy" decoding="async" alt="Tatuagem: retrato de cachorro, braço"><figcaption>Retrato de cachorro, braço</figcaption></figure></div>
+      </div>
+    </article>
+  </section>
+  <section class="gruta" id="parede" data-gruta aria-labelledby="titulo-parede">
+    <canvas aria-hidden="true"></canvas>
+    <ul class="desenhos">
+      <li><button type="button" data-de="yuri" data-por="Yuri" data-nome="Serpente e punhal" style="--x:47%;--y:30%;--l:min(13vw,26svh);--h:46svh;--xm:26%;--ym:27%;--lm:36vw;--hm:25svh" aria-label="Quero algo assim: Serpente e punhal, desenho de Yuri"><img src="img/desenho-punhal.webp" alt=""><span aria-hidden="true">Serpente e punhal</span></button></li>
+      <li><button type="button" data-de="caio" data-por="Caio" data-nome="Coruja" style="--x:88%;--y:33%;--l:min(15vw,30svh);--h:46svh;--xm:75%;--ym:25%;--lm:38vw;--hm:24svh" aria-label="Quero algo assim: Coruja, desenho de Caio"><img src="img/desenho-coruja.webp" alt=""><span aria-hidden="true">Coruja</span></button></li>
+      <li><button type="button" data-de="nara" data-por="Nara" data-nome="Mão com vela" style="--x:68%;--y:64%;--l:min(12vw,24svh);--h:42svh;--xm:50%;--ym:47%;--lm:30vw;--hm:23svh" aria-label="Quero algo assim: Mão com vela, desenho de Nara"><img src="img/desenho-vela.webp" alt=""><span aria-hidden="true">Mão com vela</span></button></li>
+      <li><button type="button" data-de="caio" data-por="Caio" data-nome="Mariposa caveira" style="--x:24%;--y:24%;--l:min(20vw,38svh);--h:25svh;--xm:30%;--ym:12.5%;--lm:42vw;--hm:11svh" aria-label="Quero algo assim: Mariposa caveira, desenho de Caio"><img src="img/desenho-mariposa.webp" alt=""><span aria-hidden="true">Mariposa caveira</span></button></li>
+      <li><button type="button" data-de="livia" data-por="Lívia" data-nome="Lobo na lua" style="--x:67%;--y:22%;--l:min(14vw,27svh);--h:34svh;--xm:81%;--ym:56%;--lm:34vw;--hm:20svh" aria-label="Quero algo assim: Lobo na lua, desenho de Lívia"><img src="img/desenho-lobo.webp" alt=""><span aria-hidden="true">Lobo na lua</span></button></li>
+      <li><button type="button" data-de="caio" data-por="Caio" data-nome="Crânio com flores" style="--x:47%;--y:68%;--l:min(14vw,28svh);--h:36svh;--xm:20%;--ym:57%;--lm:34vw;--hm:19svh" aria-label="Quero algo assim: Crânio com flores, desenho de Caio"><img src="img/desenho-cranio.webp" alt=""><span aria-hidden="true">Crânio com flores</span></button></li>
+    </ul>
+    <div class="gruta-texto">
+      <h2 id="titulo-parede">Tem desenho escondido na&nbsp;parede</h2>
+      <p>Passe a luz pela pedra. Se gostar de algum, toque nele e o desenho já entra no seu pedido.</p>
+    </div>
+    <p class="achados"><i aria-hidden="true"></i><i aria-hidden="true"></i><i aria-hidden="true"></i><i aria-hidden="true"></i><i aria-hidden="true"></i><i aria-hidden="true"></i><span data-conta>6 desenhos</span></p>
+  </section>
+  <section class="pedido" id="pedido" aria-labelledby="titulo-pedido">
+    <div class="largura">
+      <div class="mesa" data-surge>
+        <div class="mesa-abre">
+          <h2 id="titulo-pedido">Conte a sua&nbsp;ideia</h2>
+          <p>No fim você marca um dia para conversar com quem vai tatuar. O valor sai dessa conversa, porque muda de um desenho para outro.</p>
+        </div>
+        <noscript><p>Para montar o pedido por aqui, ligue o JavaScript do navegador.</p></noscript>
+        <form class="guia" data-guia novalidate>
+          <ol class="trilho" data-trilho aria-label="Etapas do pedido">
+            <li><button type="button" data-vai="1">Lugar</button></li>
+            <li><button type="button" data-vai="2">Ideia</button></li>
+            <li><button type="button" data-vai="3">Tatuador</button></li>
+            <li><button type="button" data-vai="4">Dia</button></li>
+            <li><button type="button" data-vai="5">Resumo</button></li>
+          </ol>
+          <div class="passos">
+            <fieldset class="passo" data-passo="1">
+              <legend tabindex="-1">Em que lugar do corpo?</legend>
+              <div class="corpo" role="radiogroup" aria-label="Fotos de referência">
+                <label><input type="radio" name="corpo" value="f" checked><span>Corpo feminino</span></label>
+                <label><input type="radio" name="corpo" value="m"><span>Corpo masculino</span></label>
+              </div>
+              <div class="regioes" data-regioes></div>
+              <label class="campo campo-linha"><span>Outro lugar?</span><input type="text" name="outro" maxlength="60" autocomplete="off" placeholder="Ex.: atrás da orelha"></label>
+            </fieldset>
+            <fieldset class="passo" data-passo="2" hidden>
+              <legend tabindex="-1">O que você quer tatuar?</legend>
+              <div class="parecido" data-parecido hidden><img src="data:," width="64" height="80" alt=""><p></p><button type="button">Tirar</button></div>
+              <div class="ideia">
+                <label class="campo"><span>Escreva do seu jeito</span><textarea name="ideia" rows="6" maxlength="600" placeholder="Ex.: um ramo de lavanda subindo pelo braço, só com linha fina"></textarea></label>
+                <div class="solta" data-solta>
+                  <input class="so-leitor" type="file" id="exemplo" accept="image/*">
+                  <label for="exemplo" data-solta-vazia><b>Tem uma foto de exemplo?</b><span>Clique para escolher ou arraste até aqui.</span></label>
+                  <div data-solta-cheia hidden><img src="data:," alt="Foto de exemplo que você escolheu"><button type="button">Trocar a foto</button></div>
+                </div>
+              </div>
+              <p class="nota">Pode mandar só o texto, só a foto ou os dois. A foto fica no seu aparelho.</p>
+            </fieldset>
+            <fieldset class="passo" data-passo="3" hidden>
+              <legend tabindex="-1">Com quem?</legend>
+              <div class="escolhe">
+                <label class="cartao"><input type="radio" name="artista" value="nara"><img src="img/tatuador-nara-560.webp" width="560" height="700" loading="lazy" alt=""><span><b>Nara</b> traço fino</span></label>
+                <label class="cartao"><input type="radio" name="artista" value="caio"><img src="img/tatuador-caio-560.webp" width="560" height="700" loading="lazy" alt=""><span><b>Caio</b> preto e sombra</span></label>
+                <label class="cartao"><input type="radio" name="artista" value="yuri"><img src="img/tatuador-yuri-560.webp" width="560" height="700" loading="lazy" alt=""><span><b>Yuri</b> oriental</span></label>
+                <label class="cartao"><input type="radio" name="artista" value="livia"><img src="img/tatuador-livia-560.webp" width="560" height="700" loading="lazy" alt=""><span><b>Lívia</b> realismo</span></label>
+              </div>
+              <label class="ajuda"><input type="radio" name="artista" value="ajuda"><span>Ainda não sei, me ajudem a escolher</span></label>
+            </fieldset>
+            <fieldset class="passo" data-passo="4" hidden>
+              <legend tabindex="-1">Que dia você pode vir conversar?</legend>
+              <div class="agenda">
+                <div class="calendario">
+                  <div class="mes"><button type="button" data-mes="-1" aria-label="Mês anterior">‹</button><b data-mes-nome aria-live="polite"></b><button type="button" data-mes="1" aria-label="Próximo mês">›</button></div>
+                  <div class="semana" aria-hidden="true"><span>dom</span><span>seg</span><span>ter</span><span>qua</span><span>qui</span><span>sex</span><span>sáb</span></div>
+                  <div class="dias" data-dias></div>
+                </div>
+                <div class="horas"><p data-horas-titulo aria-live="polite">Escolha um dia para ver os horários.</p><div data-horas></div></div>
+              </div>
+              <p class="nota">De terça a sábado. A conversa dura uns 30 minutos.</p>
+            </fieldset>
+            <fieldset class="passo" data-passo="5" hidden>
+              <legend tabindex="-1">Tudo certo?</legend>
+              <p>Confira o resumo. Se quiser mudar algo, é só tocar na linha.</p>
+              <label class="campo"><span>Como a gente chama você?</span><input type="text" name="nome" maxlength="60" autocomplete="given-name"></label>
+            </fieldset>
+            <div class="passo fim" data-fim hidden>
+              <h3 tabindex="-1"></h3>
+              <p>Num estúdio de verdade, o pedido chegaria agora para o tatuador. Este site é uma demonstração, então nada foi enviado nem marcado.</p>
+              <button class="botao" type="button" data-de-novo>Montar outro pedido</button>
+            </div>
+            <div class="comandos" data-comandos>
+              <button class="botao botao-escuro" type="button" data-volta>Voltar</button>
+              <p class="erro" role="alert" data-erro></p>
+              <button class="botao" type="submit" data-segue>Continuar</button>
+            </div>
+          </div>
+          <aside class="ficha" aria-label="Resumo do pedido">
+            <h3>Seu pedido</h3>
+            <ul data-ficha></ul>
+          </aside>
+        </form>
+      </div>
+    </div>
+  </section>
+  <section class="queima" id="como-funciona" data-queima aria-labelledby="titulo-funciona">
+    <div class="queima-cena">
+      <canvas data-fogo width="1280" height="720" aria-hidden="true"></canvas>
+      <h2 id="titulo-funciona">Do papel para a&nbsp;pele</h2>
+      <ol class="queima-passos">
+        <li class="vale"><img data-foco=".3" src="img/processo-conversa-2688.webp" srcset="img/processo-conversa-1344.webp 1344w, img/processo-conversa-2688.webp 2688w" sizes="max(100vw,178vh)" width="2688" height="1512" loading="lazy" alt="Nara mostra desenhos de plantas num caderno para um cliente"><div><h3>A conversa</h3><p>Vocês olham referências, medem o lugar no corpo e combinam o valor. Você já pode sair daqui com a data marcada.</p></div></li>
+        <li><img src="img/processo-decalque-2688.webp" srcset="img/processo-decalque-1344.webp 1344w, img/processo-decalque-2688.webp 2688w" sizes="max(100vw,178vh)" width="2688" height="1512" loading="lazy" alt="Mãos de luva preta aplicam o decalque de um ramo no antebraço"><div><h3>O decalque</h3><p>O desenho entra na pele primeiro como decalque. Dá para tirar e colocar de novo até ficar no lugar certo.</p></div></li>
+        <li><img src="img/processo-tatuagem-2688.webp" srcset="img/processo-tatuagem-1344.webp 1344w, img/processo-tatuagem-2688.webp 2688w" sizes="max(100vw,178vh)" width="2688" height="1512" loading="lazy" alt="Nara tatua o ramo no antebraço do cliente, sob a luz da luminária"><div><h3>A agulha</h3><p>Com o lugar aprovado, começa a tatuagem. Você para quando precisar, bebe uma água e volta.</p></div></li>
+      </ol>
+    </div>
+  </section>
+  <section class="luzes" id="estudio" aria-labelledby="titulo-estudio">
+    <div class="luzes-abre"><h2 id="titulo-estudio">Puxe a cordinha</h2><p>De caverna, só o nome e as paredes escuras. Acenda a luz e veja o estúdio por dentro.</p></div>
+    <div class="salas">
+      <div class="sala sala-recepcao" data-sala style="--fio:38%">
+        <img src="img/estudio-recepcao-1122.webp" width="1122" height="1402" loading="lazy" alt="Recepção com sofá de couro, balcão de madeira e quadros de tatuagem">
+        <div class="breu" aria-hidden="true"></div>
+        <button class="fio" type="button" aria-pressed="false" aria-label="Acender a luz: Chegue antes"><i aria-hidden="true"></i></button>
+        <div class="sala-texto"><h3>Chegue antes</h3><p>Tem sofá para quem veio acompanhar e tempo para olhar o desenho com calma.</p></div>
+      </div>
+      <div class="sala sala-maca" data-sala style="--fio:50%">
+        <img src="img/estudio-sala-1672.webp" width="1672" height="941" loading="lazy" alt="Sala de tatuagem com maca preta, luminária acesa, plantas e desenhos emoldurados na parede">
+        <div class="breu" aria-hidden="true"></div>
+        <button class="fio" type="button" aria-pressed="false" aria-label="Acender a luz: Fique à vontade"><i aria-hidden="true"></i></button>
+        <div class="sala-texto"><h3>Fique à vontade</h3><p>A gente faz pausa sempre que você pedir.</p></div>
+      </div>
+      <div class="sala sala-bancada" data-sala style="--fio:62%">
+        <img src="img/estudio-bancada-1122.webp" width="1122" height="1402" loading="lazy" alt="Bancada com máquina de tatuar, tintas, luvas pretas e agulhas ainda na embalagem">
+        <div class="breu" aria-hidden="true"></div>
+        <button class="fio" type="button" aria-pressed="false" aria-label="Acender a luz: Agulha nova"><i aria-hidden="true"></i></button>
+        <div class="sala-texto"><h3>Agulha nova</h3><p>Luva, tinta e agulha são de uso único. A embalagem é aberta na sua frente.</p></div>
+      </div>
+    </div>
+  </section>
+  <section class="cuidados" id="cuidados" aria-labelledby="titulo-cuidados">
+    <div class="largura">
+      <div class="painel" data-surge>
+        <div class="painel-foto"><img src="img/cuidados-560.webp" srcset="img/cuidados-560.webp 560w, img/cuidados-1122.webp 1122w" sizes="(max-width: 1000px) 100vw, 860px" width="1122" height="1402" loading="lazy" alt="Mão passando pomada numa tatuagem de ramo no antebraço, ao lado da pia"></div>
+        <div class="painel-texto">
+          <h2 id="titulo-cuidados">Os primeiros trinta&nbsp;dias</h2>
+          <ol class="tempo" data-tempo>
+            <li><h3>No mesmo dia</h3><p>Deixe a proteção pelo tempo que o tatuador disser. Depois, lave com água e sabonete neutro e seque sem esfregar.</p></li>
+            <li><h3>Na primeira semana</h3><p>Pele limpa e uma camada fina da pomada indicada. Vai coçar e soltar casquinha: não arranque.</p></li>
+            <li><h3>Até fechar um mês</h3><p>Nada de sol direto, mar ou piscina. Roupa apertada em cima também atrapalha.</p></li>
+            <li><h3>Daí em diante</h3><p>Protetor solar sempre que ela ficar no sol. É o que mais ajuda a tinta a durar.</p></li>
+          </ol>
+          <p class="nota-cuidados">Cada pele reage de um jeito, então vale a orientação do seu tatuador. Se aparecer pus, febre ou uma vermelhidão que só aumenta, procure um médico.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="duvidas" id="duvidas" aria-labelledby="titulo-duvidas">
+    <div class="largura duvidas-grade">
+      <div data-surge>
+        <h2 id="titulo-duvidas" data-palavras>Antes de&nbsp;vir</h2>
+        <p>Se a sua pergunta não estiver aqui, escreva no pedido. Quem responde é quem vai tatuar você.</p>
+        <ul class="quem"><li><a href="#pedido" data-com="nara"><img src="img/tatuador-nara-560.webp" width="560" height="700" loading="lazy" alt=""><span><b>Nara</b> traço fino</span></a></li><li><a href="#pedido" data-com="caio"><img src="img/tatuador-caio-560.webp" width="560" height="700" loading="lazy" alt=""><span><b>Caio</b> preto e sombra</span></a></li><li><a href="#pedido" data-com="yuri"><img src="img/tatuador-yuri-560.webp" width="560" height="700" loading="lazy" alt=""><span><b>Yuri</b> oriental</span></a></li><li><a href="#pedido" data-com="livia"><img src="img/tatuador-livia-560.webp" width="560" height="700" loading="lazy" alt=""><span><b>Lívia</b> realismo</span></a></li></ul>
+      </div>
+      <div class="perguntas" data-surge>
+        <details name="duvida" open><summary>Dói muito?<svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="M12 4v16M4 12h16"/></svg></summary><p>Dói, e muda bastante com o lugar. Braço e coxa costumam ser mais tranquilos. Costela, pé e mão incomodam mais. A gente faz pausa sempre que você pedir.</p></details>
+        <details name="duvida"><summary>Quanto vai custar?<svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="M12 4v16M4 12h16"/></svg></summary><p>Depende do tamanho, do lugar e das horas de trabalho. Quem passa o valor é o tatuador, na conversa, depois de ver a sua ideia.</p></details>
+        <details name="duvida"><summary>Posso levar um desenho pronto?<svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="M12 4v16M4 12h16"/></svg></summary><p>Pode. O tatuador ajusta o traço para funcionar na pele e no tamanho que você quer. Trabalho de outro artista a gente usa como referência, sem copiar.</p></details>
+        <details name="duvida"><summary>Vocês cobrem tatuagem antiga?<svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="M12 4v16M4 12h16"/></svg></summary><p>Muitas vezes dá. Mande uma foto dela no pedido, tirada com luz do dia, e conte o que gostaria de ver no lugar.</p></details>
+        <details name="duvida"><summary>Preciso me preparar para o dia?<svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="M12 4v16M4 12h16"/></svg></summary><p>Durma bem, coma antes de vir e não beba na véspera. Se você toma algum remédio ou tem alergia, avise o tatuador já na conversa.</p></details>
+        <details name="duvida"><summary>Menor de idade pode?<svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="M12 4v16M4 12h16"/></svg></summary><p>Aqui, só a partir de 18 anos, com documento na mão, mesmo com autorização dos pais.</p></details>
+      </div>
+    </div>
+  </section>
+  <section class="dizem" aria-labelledby="titulo-dizem">
+    <div class="largura">
+      <h2 id="titulo-dizem" data-surge data-palavras>Quem já&nbsp;passou por&nbsp;aqui</h2>
+      <div class="falas">
+        <figure class="fala fala-maior" data-surge>
+          <div class="fala-foto"><img src="img/trabalho-nara-1-1122.webp" width="560" height="700" loading="lazy" alt="Ramo de flores em traço fino no antebraço"></div>
+          <div class="fala-texto"><blockquote><p>Cheguei com três fotos salvas e nenhuma certeza. A Nara riscou no papel, eu mudei de ideia duas vezes e ela nem piscou.</p></blockquote><figcaption>Marina, ramo no antebraço</figcaption></div>
+        </figure>
+        <figure class="fala" data-surge>
+          <div class="fala-foto"><img src="img/trabalho-yuri-3-560.webp" width="560" height="700" loading="lazy" alt="Garça e sol nas costas"></div>
+          <div class="fala-texto"><blockquote><p>O Yuri me fez esperar um mês para fechar o desenho das costas. Ainda bem.</p></blockquote><figcaption>Rafael, garça nas costas</figcaption></div>
+        </figure>
+        <figure class="fala" data-surge>
+          <div class="fala-foto"><img src="img/trabalho-livia-3-560.webp" width="560" height="700" loading="lazy" alt="Retrato de cachorro no braço"></div>
+          <div class="fala-texto"><blockquote><p>Levei a foto do meu cachorro meio borrada. A Lívia pediu outra, pediu mais uma, e hoje eu entendo por quê.</p></blockquote><figcaption>Bruno, retrato no braço</figcaption></div>
+        </figure>
+      </div>
+      <p class="aviso-falas">Depoimentos inventados para esta demonstração.</p>
+    </div>
+  </section>
+  <section class="final" id="final" aria-labelledby="titulo-final" data-final data-acende>
+    <picture><source media="(max-width:767px),(max-width:1100px) and (orientation:portrait)" srcset="img/equipe-celular.webp" width="1300" height="966"><img src="img/equipe-2688.webp" srcset="img/equipe-1400.webp 1400w, img/equipe-2688.webp 2688w" sizes="max(100vw,178vh)" width="2688" height="1512" loading="lazy" alt="Caio, Nara, Yuri e Lívia rindo no sofá do estúdio, com café e um caderno de desenhos na mesa"></picture>
+    <div class="final-escuro" aria-hidden="true"></div>
+    <div class="final-texto">
+      <h2 id="titulo-final">Passa aqui</h2>
+      <p>Traga a ideia do jeito que ela estiver. O café é por nossa conta.</p>
+      <a class="botao" href="#pedido">Quero tatuar</a>
+    </div>
+  </section>
+</main>
+
+<footer class="rodape" id="rodape">
+  <div class="largura">
+    <a class="marca" href="#topo" aria-label="Dark Cave, voltar ao topo"><img src="img/simbolo-160.webp" width="160" height="130" alt="" loading="lazy"><span aria-hidden="true">Dark <i>Cave</i></span></a>
+    <nav aria-label="Rodapé"><a href="#trabalhos">Tatuagens</a><a href="#tatuadores">Tatuadores</a><a href="#estudio">Estúdio</a><a href="#como-funciona">Como funciona</a><a href="#cuidados">Cuidados</a><a href="#duvidas">Dúvidas</a></nav>
+    <p>Site feito pela <a class="siteslab-link" href="https://siteslab1.github.io/sites-lab/" target="_blank" rel="noopener">Sites Lab</a> como demonstração. O Dark Cave não existe: as pessoas, as tatuagens e os depoimentos são inventados, e nenhum pedido é enviado.</p>
+  </div>
+</footer>
+</body>
+</html>

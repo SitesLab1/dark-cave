@@ -1,0 +1,104 @@
+/* como funciona */
+.funciona{padding-bottom:clamp(80px,8vw,140px)}
+.etapas{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1.55fr .85fr 1.2fr;gap:0 clamp(16px,1.8vw,28px);position:relative}
+.etapa{position:relative;min-width:0}
+.etapa-foto{height:clamp(240px,44svh,430px);border-radius:20px;overflow:hidden}
+.e-1 .etapa-foto{border-radius:32px 20px 20px 20px}
+.etapa-foto img{width:100%;height:100%;object-fit:cover}
+.etapa-n{position:relative;display:flex;align-items:center;height:72px;text-transform:uppercase;font:900 3rem/1 var(--cond);color:var(--luz)}
+.etapa-n::after{content:"";flex:1;height:2px;margin-left:16px;margin-right:calc(clamp(16px,1.8vw,28px)*-1 + 12px);background:var(--brasa);transform-origin:0 0}
+.e-3 .etapa-n::after{margin-right:0}
+.etapa p{margin-top:10px;max-width:30em;text-wrap:pretty}
+
+/* depoimentos */
+.dizem{padding-bottom:clamp(80px,8vw,140px)}
+.falas{display:grid;grid-template-columns:7fr 5fr;gap:clamp(28px,3vw,48px) clamp(32px,6vw,110px);margin-top:clamp(28px,3vw,48px)}
+.fala-maior{grid-row:span 2}
+.fala blockquote{margin:14px 0 12px}
+.fala p{font-size:clamp(1.15rem,1.4vw,1.4rem);line-height:1.4;text-wrap:pretty}
+.fala-maior p{font:800 clamp(2rem,3.5vw,3.6rem)/1.02 var(--cond);text-wrap:balance}
+.fala figcaption,.aviso-falas{color:#CBBFAB}
+.estrelas{fill:var(--luz);display:block}
+.aviso-falas{margin-top:32px;font-size:.9375rem}
+
+/* cuidados */
+.cuidados{padding-bottom:clamp(80px,8vw,140px)}
+.painel{display:grid;grid-template-columns:5fr 7fr;border-radius:32px;overflow:hidden;background:var(--pedra)}
+.painel-foto{position:relative;min-height:420px}
+.painel-foto img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.painel-texto{padding:clamp(24px,3.4vw,56px)}
+.tempo{list-style:none;margin:clamp(22px,2.2vw,34px) 0 0;padding:0;position:relative}
+.tempo::before{content:"";position:absolute;left:7px;top:10px;bottom:34px;width:2px;background:var(--brasa);transform-origin:0 0}
+.tempo li{position:relative;padding:0 0 22px 38px}
+.tempo li::before{content:"";position:absolute;left:0;top:7px;width:16px;height:16px;border-radius:50%;background:var(--luz)}
+.tempo h3{font-size:1.65rem}.tempo p{margin-top:4px;max-width:34em;text-wrap:pretty}
+.nota-cuidados{color:#CBBFAB;font-size:.9375rem;max-width:40em}
+
+/* dúvidas */
+.duvidas{padding-bottom:clamp(80px,8vw,140px)}
+.duvidas-grade{display:grid;grid-template-columns:4fr 7fr;gap:24px clamp(32px,6vw,100px);align-items:start}
+.duvidas-grade>div:first-child{position:sticky;top:calc(var(--alt-cab) + 24px)}
+.duvidas h2+p{margin-top:16px;max-width:24em}
+.perguntas{interpolate-size:allow-keywords}
+.perguntas details{border-bottom:2px solid #3a332d}
+.perguntas details:first-child{border-top:2px solid #3a332d}
+.perguntas summary{display:flex;align-items:center;justify-content:space-between;gap:20px;min-height:72px;padding:10px 0;list-style:none;cursor:pointer;font:800 clamp(1.5rem,1.9vw,2rem)/1.05 var(--cond);touch-action:manipulation}
+.perguntas summary::-webkit-details-marker{display:none}
+.perguntas svg{flex:none;fill:none;stroke:var(--luz);stroke-width:2.6;stroke-linecap:round}
+.perguntas details p{padding-bottom:22px;max-width:38em;text-wrap:pretty}
+@media (hover:hover){.perguntas summary:hover{color:var(--luz)}}
+
+/* final e rodapé */
+.final{position:relative;display:flex;align-items:center;min-height:min(92svh,860px);overflow:hidden}
+.final>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:100% 50%}
+.final-escuro{position:absolute;inset:0;background:linear-gradient(#000,transparent 22% 80%,#000)}
+.final-texto{position:relative;padding-inline:var(--margem)}
+.final h2{font-size:clamp(3.2rem,7.6vw,8.2rem);line-height:.86;max-width:7em}
+.final h2 i{text-transform:uppercase;font:900 .98em/.8 var(--cond);color:var(--luz)}
+.final p{margin:22px 0 26px;font-size:1.25rem}
+.rodape{padding:36px 0 calc(40px + env(safe-area-inset-bottom))}
+.rodape .largura{display:grid;grid-template-columns:auto 1fr;gap:20px 48px;align-items:center}
+.rodape nav{display:flex;flex-wrap:wrap;justify-content:flex-end;gap:0 24px}
+.rodape nav a{display:flex;align-items:center;min-height:48px;text-decoration:none;font-weight:600}
+@media (hover:hover){.rodape nav a:hover{color:var(--luz)}}
+.rodape p{grid-column:1/-1;padding-top:20px;border-top:2px solid var(--pedra);color:#CBBFAB;font-size:.9375rem;max-width:none}
+
+@media (prefers-reduced-motion:no-preference){
+  /* três encontros: foto abre de cima, número entra e a linha corre até o próximo */
+  .js .etapas[data-surge],.js .painel[data-surge],.js .perguntas[data-surge]{opacity:1;transform:none}
+  .js .etapa{--e:0s}.js .e-2{--e:.28s}.js .e-3{--e:.52s}
+  .js .etapa-foto{clip-path:inset(0 0 100% 0 round 20px);transition:clip-path .9s var(--sai) var(--e)}
+  .js .etapas.dentro .etapa-foto{clip-path:inset(0 round 20px)}
+  .js .etapa :is(h3,p),.js .etapa-n{opacity:0;transition:opacity .5s calc(var(--e) + .25s)}
+  .js .etapas.dentro .etapa :is(h3,p),.js .etapas.dentro .etapa-n{opacity:1}
+  .js .etapa-n::after{transform:scaleX(0);transition:transform .7s var(--sai) calc(var(--e) + .35s)}
+  .js .etapas.dentro .etapa-n::after{transform:none}
+  /* cuidados: a linha do tempo desce e acende cada ponto */
+  .js .painel-foto img{transform:scale(1.12);transition:transform 1.4s var(--sai)}.js .painel.dentro .painel-foto img{transform:none}
+  .js .tempo::before{transform:scaleY(0);transition:transform 1.5s cubic-bezier(.5,0,.2,1) .15s}.js .painel.dentro .tempo::before{transform:none}
+  .js .tempo li::before{transform:scale(0);transition:transform .4s var(--sai) calc(var(--t,0)*.3s + .2s)}.js .painel.dentro .tempo li::before{transform:none}
+  .js .tempo li>*{opacity:0;transition:opacity .45s calc(var(--t,0)*.3s + .25s)}.js .painel.dentro .tempo li>*{opacity:1}
+  .tempo li:nth-child(2){--t:1}.tempo li:nth-child(3){--t:2}.tempo li:nth-child(4){--t:3}
+  /* dúvidas */
+  .js .perguntas details{opacity:0;transform:translateX(26px);transition:opacity .4s calc(var(--i,0)*50ms),transform .6s var(--sai) calc(var(--i,0)*50ms)}.js .perguntas.dentro details{opacity:1;transform:none}
+  .perguntas details:nth-child(2){--i:1}.perguntas details:nth-child(3){--i:2}.perguntas details:nth-child(4){--i:3}.perguntas details:nth-child(5){--i:4}.perguntas details:nth-child(6){--i:5}
+  .perguntas details::details-content{height:0;overflow:clip;transition:height .3s var(--sai),content-visibility .3s allow-discrete}
+  .perguntas details[open]::details-content{height:auto}
+  .perguntas svg{transition:transform .3s var(--sai)}
+  /* final: a luz de dentro da caverna sobe */
+  .js .final>img{opacity:.12;transition:opacity 1.8s cubic-bezier(.4,0,.2,1)}.js .final.dentro>img{opacity:1}
+  .js .final-texto>*{opacity:0;transform:translateY(20px);transition:opacity .6s,transform .8s var(--sai)}
+  .js .final.dentro .final-texto>*{opacity:1;transform:none}.js .final.dentro .final-texto>:nth-child(2){transition-delay:.12s}.js .final.dentro .final-texto>:nth-child(3){transition-delay:.2s}
+}
+.perguntas details[open] svg{transform:rotate(45deg)}
+@media (max-width:1000px){
+  .painel{grid-template-columns:1fr}.painel-foto{min-height:0;aspect-ratio:4/3}
+  .duvidas-grade,.falas{grid-template-columns:1fr}.duvidas-grade>div:first-child{position:static}.fala-maior{grid-row:auto}
+}
+@media (max-width:767px){
+  .etapas{grid-template-columns:1fr;gap:36px}
+  .etapa-foto{height:auto;aspect-ratio:4/3}.e-2 .etapa-foto{aspect-ratio:1}
+  .painel{border-radius:24px}
+  .final{align-items:flex-end;min-height:88svh;padding-bottom:48px}.final>img{height:74%;object-position:88% 50%}.final-escuro{background:linear-gradient(#000,transparent 20% 40%,#000 74%)}
+  .rodape .largura{grid-template-columns:1fr}.rodape nav{display:grid;grid-template-columns:1fr 1fr}
+}
