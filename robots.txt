@@ -1,4 +1,3 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://siteslab1.github.io/dark-cave/sitemap.xml
